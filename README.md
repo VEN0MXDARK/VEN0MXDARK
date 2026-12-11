@@ -31,6 +31,18 @@
 ### 📊 github activity
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <img height="195" src="./assets/stats-light.svg" alt="VEN0MXDARK GitHub stats">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
+    <img height="195" src="./assets/langs-light.svg" alt="Most used languages">
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=VEN0MXDARK&hide_border=true&background=00000000&ring=a3e635&fire=a3e635&currStreakLabel=a3e635&sideLabels=9ca3af&currStreakNum=e6edf3&sideNums=e6edf3&dates=6b7280&dayNums=9ca3af" alt="Commit streak">
 </p>
 
