@@ -1,8 +1,8 @@
 <!-- VEN0MXDARK · profile README · banner in ./assets (light + dark) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pl-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pl-light.svg">
-  <img src="./assets/pl-light.svg" width="100%" alt="Portrait of Abdul Rehman (VEN0MXDARK) drawn entirely with letters and code characters, with numbered notes: Python architect, writing code that bites, silent in the terminal, lethal in execution.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pl-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pl-light.svg?v=2">
+  <img src="./assets/pl-light.svg?v=2" width="100%" alt="Portrait of Abdul Rehman (VEN0MXDARK) drawn entirely with letters and code characters, with numbered notes: Python architect, writing code that bites, silent in the terminal, lethal in execution.">
 </picture>
 
 <h1 align="center">Abdul Rehman · VEN0MXDARK</h1>
