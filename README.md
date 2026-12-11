@@ -28,19 +28,10 @@
 | 🛰️ | **[AR Labs Scout](https://github.com/VEN0MXDARK/Scraper)** | A free, no-API-key business & place finder built on open data — search any city by category, break a country down by city, all local (Python + Flask). |
 | 🌐 | **[AR Labs](https://github.com/VEN0MXDARK/AR-LABS)** | An interactive **3D web experience** (React · Vite · Three.js · Tailwind). → [live demo](https://ven0mxdark.github.io/AR-LABS/) |
 
-### 📊 github stats
+### 📊 github activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VEN0MXDARK&show_icons=true&hide_border=true&count_private=false&bg_color=00000000&title_color=a3e635&icon_color=a3e635&text_color=9ca3af" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VEN0MXDARK&layout=compact&hide_border=true&langs_count=8&bg_color=00000000&title_color=a3e635&text_color=9ca3af" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VEN0MXDARK&hide_border=true&background=00000000&ring=a3e635&fire=a3e635&currStreakLabel=a3e635&sideLabels=9ca3af&currStreakNum=e6edf3&sideNums=e6edf3&dates=6b7280&dayNums=9ca3af" alt="Streak">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VEN0MXDARK&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=5&margin-h=5" alt="Trophies">
+  <img src="https://streak-stats.demolab.com?user=VEN0MXDARK&hide_border=true&background=00000000&ring=a3e635&fire=a3e635&currStreakLabel=a3e635&sideLabels=9ca3af&currStreakNum=e6edf3&sideNums=e6edf3&dates=6b7280&dayNums=9ca3af" alt="Commit streak">
 </p>
 
 ### 🛠️ toolbox
